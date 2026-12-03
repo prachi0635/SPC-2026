@@ -11,7 +11,6 @@ A collection of C programs developed while learning core programming concepts du
 - **Number-Based Programs:** Prime numbers, Armstrong numbers, palindromes, GCD, LCM, and other numerical problems.
 - **Pattern Printing:** Number, star, and character patterns.
 - **Arrays & Matrices:** Array operations, searching, sorting, and matrix manipulation.
-- **Strings:** String handling and manipulation.
 - **Functions & Recursion:** Modular programming and recursive problem-solving.
 - **Bitwise Operations:** Bit manipulation and bitwise operators.
 
